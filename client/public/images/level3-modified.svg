@@ -1,0 +1,65 @@
+<svg width="500" height="300" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect width="500" height="200" fill="#87CEEB"/>
+  
+  <!-- Ocean -->
+  <rect y="200" width="500" height="100" fill="#006994"/>
+  
+  <!-- Waves -->
+  <path d="M0,220 Q50,210 100,220 T200,220 T300,220 T400,220 T500,220" 
+        stroke="#4682B4" stroke-width="3" fill="none"/>
+  <path d="M0,240 Q50,230 100,240 T200,240 T300,240 T400,240 T500,240" 
+        stroke="#4682B4" stroke-width="2" fill="none"/>
+  
+  <!-- Beach -->
+  <polygon points="0,200 500,200 500,220 0,250" fill="#F4A460"/>
+  
+  <!-- Palm Trees - First difference: missing coconuts -->
+  <rect x="80" y="140" width="8" height="60" fill="#8B4513"/>
+  <ellipse cx="84" cy="130" rx="25" ry="15" fill="#228B22"/>
+  <ellipse cx="84" cy="125" rx="20" ry="12" fill="#228B22"/>
+  
+  <rect x="350" y="120" width="10" height="80" fill="#8B4513"/>
+  <ellipse cx="355" cy="110" rx="30" ry="18" fill="#228B22"/>
+  <ellipse cx="355" cy="105" rx="25" ry="15" fill="#228B22"/>
+  
+  <!-- Beach Umbrellas -->
+  <rect x="150" y="180" width="3" height="40" fill="#8B4513"/>
+  <ellipse cx="151.5" cy="175" rx="20" ry="8" fill="#FF69B4"/>
+  
+  <rect x="250" y="190" width="3" height="30" fill="#8B4513"/>
+  <ellipse cx="251.5" cy="185" rx="18" ry="7" fill="#FFD700"/>
+  
+  <rect x="380" y="185" width="3" height="35" fill="#8B4513"/>
+  <ellipse cx="381.5" cy="180" rx="22" ry="9" fill="#FF4500"/>
+  
+  <!-- Beach Chairs - Second difference: blue chair is green -->
+  <rect x="180" y="200" width="15" height="12" fill="#00FF00"/>
+  <rect x="185" y="195" width="5" height="8" fill="#00FF00"/>
+  
+  <rect x="320" y="205" width="15" height="12" fill="#FF0000"/>
+  <rect x="325" y="200" width="5" height="8" fill="#FF0000"/>
+  
+  <!-- Seagulls -->
+  <path d="M100,80 Q105,75 110,80" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+  <path d="M105,82 Q110,77 115,82" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+  
+  <path d="M300,60 Q305,55 310,60" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+  <path d="M305,62 Q310,57 315,62" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+  
+  <!-- Sun -->
+  <circle cx="450" cy="50" r="30" fill="#FFD700"/>
+  
+  <!-- Sailboat - Third difference: sail is red -->
+  <polygon points="420,150 440,150 430,120" fill="#FF0000"/>
+  <rect x="425" y="150" width="20" height="5" fill="#8B4513"/>
+  <rect x="430" y="120" width="2" height="35" fill="#8B4513"/>
+  
+  <!-- Fourth difference: extra starfish -->
+  <polygon points="150,230 155,235 165,235 158,242 160,252 150,247 140,252 142,242 135,235 145,235" fill="#FF6347"/>
+  
+  <!-- Fifth difference: extra crab -->
+  <ellipse cx="380" cy="220" rx="8" ry="5" fill="#FF4500"/>
+  <rect x="375" y="218" width="3" height="2" fill="#FF4500"/>
+  <rect x="382" y="218" width="3" height="2" fill="#FF4500"/>
+</svg>

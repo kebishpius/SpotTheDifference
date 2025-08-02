@@ -1,0 +1,70 @@
+<svg width="500" height="300" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect width="500" height="180" fill="#87CEEB"/>
+  
+  <!-- Mountains Background -->
+  <polygon points="0,180 80,100 160,180" fill="#8FBC8F"/>
+  <polygon points="120,180 200,80 280,180" fill="#9ACD32"/>
+  <polygon points="240,180 320,90 400,180" fill="#8FBC8F"/>
+  <polygon points="360,180 440,70 500,180" fill="#9ACD32"/>
+  
+  <!-- Mountain Snow Caps -->
+  <polygon points="180,90 200,80 220,90" fill="#FFFFFF"/>
+  <polygon points="300,100 320,90 340,100" fill="#FFFFFF"/>
+  <polygon points="420,80 440,70 460,80" fill="#FFFFFF"/>
+  
+  <!-- Valley -->
+  <rect y="180" width="500" height="120" fill="#228B22"/>
+  
+  <!-- Pine Trees -->
+  <polygon points="60,160 70,120 80,160" fill="#006400"/>
+  <rect x="68" y="160" width="4" height="20" fill="#8B4513"/>
+  
+  <polygon points="140,170 155,130 170,170" fill="#006400"/>
+  <rect x="153" y="170" width="4" height="15" fill="#8B4513"/>
+  
+  <polygon points="300,165 315,125 330,165" fill="#006400"/>
+  <rect x="313" y="165" width="4" height="18" fill="#8B4513"/>
+  
+  <polygon points="380,175 395,135 410,175" fill="#006400"/>
+  <rect x="393" y="175" width="4" height="12" fill="#8B4513"/>
+  
+  <!-- Lake -->
+  <ellipse cx="250" cy="220" rx="80" ry="25" fill="#4682B4"/>
+  
+  <!-- Cabin -->
+  <rect x="180" y="190" width="60" height="40" fill="#8B4513"/>
+  <polygon points="180,190 210,170 240,190" fill="#D2691E"/>
+  <rect x="195" y="205" width="15" height="20" fill="#654321"/>
+  <rect x="215" y="200" width="10" height="10" fill="#87CEEB"/>
+  
+  <!-- Cabin Chimney -->
+  <rect x="220" y="165" width="6" height="15" fill="#8B4513"/>
+  
+  <!-- Smoke -->
+  <circle cx="223" cy="155" r="3" fill="#D3D3D3"/>
+  <circle cx="225" cy="150" r="4" fill="#D3D3D3"/>
+  <circle cx="228" cy="145" r="3" fill="#D3D3D3"/>
+  
+  <!-- Wildlife -->
+  <ellipse cx="120" cy="200" rx="8" ry="5" fill="#8B4513"/>
+  <circle cx="115" cy="198" r="3" fill="#8B4513"/>
+  <rect x="118" y="196" width="2" height="3" fill="#000000"/>
+  <rect x="120" y="196" width="2" height="3" fill="#000000"/>
+  
+  <!-- Eagle -->
+  <path d="M350,120 Q355,115 360,120" stroke="#654321" stroke-width="2" fill="none"/>
+  <path d="M355,122 Q360,117 365,122" stroke="#654321" stroke-width="2" fill="none"/>
+  
+  <!-- Flowers -->
+  <circle cx="100" cy="210" r="3" fill="#FF69B4"/>
+  <circle cx="110" cy="215" r="3" fill="#FFD700"/>
+  <circle cx="320" cy="205" r="3" fill="#FF4500"/>
+  
+  <!-- Rocks -->
+  <ellipse cx="150" cy="225" rx="12" ry="8" fill="#696969"/>
+  <ellipse cx="350" cy="230" rx="15" ry="10" fill="#708090"/>
+  
+  <!-- Sun -->
+  <circle cx="450" cy="40" r="25" fill="#FFD700"/>
+</svg>

@@ -1,0 +1,51 @@
+<svg width="500" height="300" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect width="500" height="200" fill="#87CEEB"/>
+  
+  <!-- Buildings -->
+  <rect x="30" y="120" width="80" height="180" fill="#808080"/>
+  <rect x="120" y="100" width="60" height="200" fill="#A9A9A9"/>
+  <rect x="190" y="140" width="70" height="160" fill="#696969"/>
+  <rect x="270" y="90" width="90" height="210" fill="#778899"/>
+  <rect x="370" y="130" width="100" height="170" fill="#708090"/>
+  
+  <!-- Windows - First difference: one window off -->
+  <rect x="45" y="140" width="15" height="15" fill="#000000"/>
+  <rect x="65" y="140" width="15" height="15" fill="#FFD700"/>
+  <rect x="45" y="165" width="15" height="15" fill="#FFD700"/>
+  <rect x="65" y="165" width="15" height="15" fill="#FFD700"/>
+  
+  <rect x="135" y="120" width="12" height="12" fill="#FFD700"/>
+  <rect x="155" y="120" width="12" height="12" fill="#FFD700"/>
+  <rect x="135" y="140" width="12" height="12" fill="#FFD700"/>
+  <rect x="155" y="140" width="12" height="12" fill="#FFD700"/>
+  
+  <rect x="205" y="160" width="10" height="10" fill="#FFD700"/>
+  <rect x="225" y="160" width="10" height="10" fill="#FFD700"/>
+  <rect x="245" y="160" width="10" height="10" fill="#FFD700"/>
+  
+  <rect x="290" y="110" width="15" height="15" fill="#FFD700"/>
+  <rect x="315" y="110" width="15" height="15" fill="#FFD700"/>
+  <rect x="340" y="110" width="15" height="15" fill="#FFD700"/>
+  
+  <!-- Road -->
+  <rect y="300" width="500" height="100" fill="#2F4F4F"/>
+  
+  <!-- Cars - Second difference: red car missing -->
+  <rect x="280" y="250" width="50" height="25" fill="#0000FF"/>
+  <circle cx="295" cy="280" r="6" fill="#000000"/>
+  <circle cx="315" cy="280" r="6" fill="#000000"/>
+  
+  <!-- Traffic Light - Third difference: green light is red -->
+  <rect x="400" y="200" width="10" height="40" fill="#000000"/>
+  <circle cx="405" cy="210" r="4" fill="#FF0000"/>
+  <circle cx="405" cy="220" r="4" fill="#FFFF00"/>
+  <circle cx="405" cy="230" r="4" fill="#FF0000"/>
+  
+  <!-- Street Lamp -->
+  <rect x="170" y="180" width="3" height="80" fill="#696969"/>
+  <circle cx="171.5" cy="175" r="8" fill="#FFD700"/>
+  
+  <!-- Fourth difference: extra antenna on building -->
+  <rect x="150" y="85" width="2" height="20" fill="#000000"/>
+</svg>
