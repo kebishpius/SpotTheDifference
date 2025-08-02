@@ -9,9 +9,9 @@ export const levels: Level[] = [
     timeLimit: 120, // 2 minutes
     difficulty: "Easy",
     differences: [
-      { id: 1, x: 150, y: 100, radius: 25, found: false },
-      { id: 2, x: 300, y: 200, radius: 30, found: false },
-      { id: 3, x: 450, y: 150, radius: 20, found: false }
+      { id: 1, x: 150, y: 185, radius: 25, found: false }, // Missing pink flower
+      { id: 2, x: 90, y: 95, radius: 25, found: false }, // Extra chimney
+      { id: 3, x: 152, y: 132, radius: 25, found: false } // Different window color
     ]
   },
   {
@@ -22,10 +22,10 @@ export const levels: Level[] = [
     timeLimit: 100, // 1 min 40 sec
     difficulty: "Easy",
     differences: [
-      { id: 1, x: 120, y: 80, radius: 22, found: false },
-      { id: 2, x: 280, y: 180, radius: 25, found: false },
-      { id: 3, x: 420, y: 120, radius: 28, found: false },
-      { id: 4, x: 350, y: 250, radius: 20, found: false }
+      { id: 1, x: 52, y: 147, radius: 20, found: false }, // Window turned off
+      { id: 2, x: 105, y: 270, radius: 25, found: false }, // Missing red car
+      { id: 3, x: 405, y: 230, radius: 15, found: false }, // Green light turned red
+      { id: 4, x: 151, y: 95, radius: 15, found: false } // Extra antenna on building
     ]
   },
   {
@@ -36,11 +36,11 @@ export const levels: Level[] = [
     timeLimit: 90, // 1 min 30 sec
     difficulty: "Medium",
     differences: [
-      { id: 1, x: 100, y: 90, radius: 18, found: false },
-      { id: 2, x: 250, y: 160, radius: 22, found: false },
-      { id: 3, x: 380, y: 110, radius: 20, found: false },
-      { id: 4, x: 320, y: 220, radius: 25, found: false },
-      { id: 5, x: 180, y: 280, radius: 18, found: false }
+      { id: 1, x: 87, y: 140, radius: 20, found: false }, // Missing coconuts
+      { id: 2, x: 187, y: 207, radius: 20, found: false }, // Blue chair is green
+      { id: 3, x: 430, y: 135, radius: 20, found: false }, // White sail is red
+      { id: 4, x: 150, y: 240, radius: 20, found: false }, // Extra starfish
+      { id: 5, x: 380, y: 220, radius: 15, found: false } // Extra crab
     ]
   },
   {
@@ -51,12 +51,12 @@ export const levels: Level[] = [
     timeLimit: 80, // 1 min 20 sec
     difficulty: "Medium",
     differences: [
-      { id: 1, x: 110, y: 70, radius: 15, found: false },
-      { id: 2, x: 220, y: 140, radius: 18, found: false },
-      { id: 3, x: 360, y: 90, radius: 20, found: false },
-      { id: 4, x: 290, y: 200, radius: 16, found: false },
-      { id: 5, x: 150, y: 260, radius: 19, found: false },
-      { id: 6, x: 400, y: 180, radius: 17, found: false }
+      { id: 1, x: 200, y: 90, radius: 20, found: false }, // Missing snow cap
+      { id: 2, x: 222, y: 205, radius: 15, found: false }, // Different window color
+      { id: 3, x: 225, y: 150, radius: 20, found: false }, // No smoke
+      { id: 4, x: 90, y: 220, radius: 15, found: false }, // Extra flower
+      { id: 5, x: 207, y: 130, radius: 18, found: false }, // Extra bird
+      { id: 6, x: 280, y: 235, radius: 15, found: false } // Extra rock
     ]
   },
   {
@@ -67,13 +67,13 @@ export const levels: Level[] = [
     timeLimit: 70, // 1 min 10 sec
     difficulty: "Hard",
     differences: [
-      { id: 1, x: 95, y: 85, radius: 12, found: false },
-      { id: 2, x: 185, y: 125, radius: 15, found: false },
-      { id: 3, x: 275, y: 95, radius: 14, found: false },
-      { id: 4, x: 365, y: 155, radius: 13, found: false },
-      { id: 5, x: 140, y: 230, radius: 16, found: false },
-      { id: 6, x: 320, y: 240, radius: 12, found: false },
-      { id: 7, x: 420, y: 110, radius: 14, found: false }
+      { id: 1, x: 50, y: 30, radius: 15, found: false }, // Missing star
+      { id: 2, x: 170, y: 150, radius: 18, found: false }, // Different colored solar panel
+      { id: 3, x: 231, y: 98, radius: 12, found: false }, // Green antenna light
+      { id: 4, x: 410, y: 95, radius: 12, found: false }, // Extra crater on moon
+      { id: 5, x: 125, y: 162, radius: 18, found: false }, // Missing asteroid
+      { id: 6, x: 180, y: 180, radius: 15, found: false }, // Extra comet
+      { id: 7, x: 327, y: 150, radius: 12, found: false } // Extra space station module
     ]
   }
 ];

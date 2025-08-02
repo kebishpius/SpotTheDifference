@@ -42,20 +42,17 @@ export default function GameBoard() {
   }, [level, gamePhase, tick, setTimer]);
 
   const handleImageClick = (event: React.MouseEvent<HTMLImageElement>, imageType: 'original' | 'modified') => {
-    if (gamePhase !== 'playing' || !level || !gameAreaRef.current) return;
+    if (gamePhase !== 'playing' || !level) return;
 
     const rect = event.currentTarget.getBoundingClientRect();
-    const gameAreaRect = gameAreaRef.current.getBoundingClientRect();
     
-    // Calculate relative position within the game area
-    const x = event.clientX - gameAreaRect.left;
-    const y = event.clientY - gameAreaRect.top;
+    // Calculate relative position within the clicked image
+    const x = event.clientX - rect.left;
+    const y = event.clientY - rect.top;
     
-    // Convert to image coordinates (assuming both images are the same size)
-    const imageWidth = rect.width;
-    const imageHeight = rect.height;
-    const imageX = (x - (imageType === 'original' ? 0 : imageWidth / 2)) * (500 / (imageWidth / 2));
-    const imageY = y * (300 / imageHeight);
+    // Convert to SVG coordinates (500x300)
+    const imageX = (x / rect.width) * 500;
+    const imageY = (y / rect.height) * 300;
 
     // Check if click is on a difference
     const clickedDifference = level.differences.find(diff => {
@@ -76,8 +73,12 @@ export default function GameBoard() {
         }, 300);
       }
     } else {
-      // Show incorrect click feedback
-      setClickPosition({ x, y });
+      // Show incorrect click feedback - convert back to relative position for UI
+      const gameAreaRect = gameAreaRef.current?.getBoundingClientRect();
+      const relativeX = gameAreaRect ? event.clientX - gameAreaRect.left : x;
+      const relativeY = gameAreaRect ? event.clientY - gameAreaRect.top : y;
+      
+      setClickPosition({ x: relativeX, y: relativeY });
       setShowIncorrect(true);
       setTimeout(() => {
         setShowIncorrect(false);
