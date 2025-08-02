@@ -75,6 +75,109 @@ export const levels: Level[] = [
       { id: 6, x: 180, y: 180, radius: 15, found: false }, // Extra comet
       { id: 7, x: 327, y: 150, radius: 12, found: false } // Extra space station module
     ]
+  },
+  {
+    id: 6,
+    name: "Underwater World",
+    originalImage: "/images/level6-original.svg",
+    modifiedImage: "/images/level6-modified.svg",
+    timeLimit: 60, // 1 minute
+    difficulty: "Hard",
+    differences: [
+      { id: 1, x: 50, y: 250, radius: 15, found: false }, // Missing bubble
+      { id: 2, x: 180, y: 290, radius: 18, found: false }, // Different colored coral
+      { id: 3, x: 380, y: 140, radius: 14, found: false }, // Different colored fish
+      { id: 4, x: 150, y: 160, radius: 16, found: false }, // Extra octopus
+      { id: 5, x: 315, y: 270, radius: 13, found: false }, // Extra treasure chest
+      { id: 6, x: 90, y: 80, radius: 15, found: false }, // Different submarine window
+      { id: 7, x: 65, y: 140, radius: 12, found: false }, // Extra school of fish
+      { id: 8, x: 349, y: 240, radius: 12, found: false } // Missing starfish arm
+    ]
+  },
+  {
+    id: 7,
+    name: "Medieval Castle",
+    originalImage: "/images/level7-original.svg",
+    modifiedImage: "/images/level7-modified.svg",
+    timeLimit: 55, // 55 seconds
+    difficulty: "Hard",
+    differences: [
+      { id: 1, x: 120, y: 50, radius: 20, found: false }, // Missing cloud
+      { id: 2, x: 187, y: 110, radius: 15, found: false }, // Different colored window
+      { id: 3, x: 147, y: 40, radius: 12, found: false }, // Different colored flag
+      { id: 4, x: 410, y: 130, radius: 25, found: false }, // Extra dragon
+      { id: 5, x: 162, y: 82, radius: 11, found: false }, // Extra archer
+      { id: 6, x: 360, y: 45, radius: 16, found: false }, // Different tower top
+      { id: 7, x: 400, y: 175, radius: 14, found: false }, // Missing knight
+      { id: 8, x: 90, y: 190, radius: 18, found: false }, // Extra catapult
+      { id: 9, x: 309, y: 54, radius: 13, found: false } // Extra banner
+    ]
+  },
+  {
+    id: 8,
+    name: "Jungle Adventure",
+    originalImage: "/images/level8-original.svg",
+    modifiedImage: "/images/level8-modified.svg",
+    timeLimit: 50, // 50 seconds
+    difficulty: "Expert",
+    differences: [
+      { id: 1, x: 170, y: 110, radius: 12, found: false }, // Different colored monkey
+      { id: 2, x: 90, y: 70, radius: 10, found: false }, // Missing red parrot
+      { id: 3, x: 252, y: 80, radius: 11, found: false }, // Different colored butterfly
+      { id: 4, x: 330, y: 240, radius: 13, found: false }, // Extra flower
+      { id: 5, x: 350, y: 200, radius: 10, found: false }, // Missing spider
+      { id: 6, x: 380, y: 180, radius: 14, found: false }, // Extra snake
+      { id: 7, x: 120, y: 200, radius: 11, found: false }, // Extra frog
+      { id: 8, x: 100, y: 110, radius: 12, found: false }, // Different vine direction
+      { id: 9, x: 280, y: 70, radius: 10, found: false }, // Extra bird
+      { id: 10, x: 205, y: 248, radius: 13, found: false } // Missing jaguar spot
+    ]
+  },
+  {
+    id: 9,
+    name: "Arctic Expedition",
+    originalImage: "/images/level9-original.svg",
+    modifiedImage: "/images/level9-modified.svg",
+    timeLimit: 45, // 45 seconds
+    difficulty: "Expert",
+    differences: [
+      { id: 1, x: 250, y: 140, radius: 11, found: false }, // Missing mountain
+      { id: 2, x: 400, y: 110, radius: 10, found: false }, // Different ice cap
+      { id: 3, x: 150, y: 230, radius: 12, found: false }, // Different colored polar bear
+      { id: 4, x: 290, y: 230, radius: 9, found: false }, // Missing small penguin
+      { id: 5, x: 79, y: 245, radius: 11, found: false }, // Missing walrus tusk
+      { id: 6, x: 430, y: 215, radius: 10, found: false }, // Different colored hat
+      { id: 7, x: 180, y: 160, radius: 12, found: false }, // Extra whale
+      { id: 8, x: 160, y: 210, radius: 9, found: false }, // Extra fish
+      { id: 9, x: 300, y: 190, radius: 11, found: false }, // Extra ice formation
+      { id: 10, x: 250, y: 90, radius: 10, found: false }, // Extra aurora color
+      { id: 11, x: 320, y: 200, radius: 10, found: false } // Placeholder for 11th difference
+    ]
+  },
+  {
+    id: 10,
+    name: "Cyberpunk City",
+    originalImage: "/images/level10-original.svg",
+    modifiedImage: "/images/level10-modified.svg",
+    timeLimit: 40, // 40 seconds
+    difficulty: "Master",
+    differences: [
+      { id: 1, x: 30, y: 164, radius: 8, found: false }, // Different colored window
+      { id: 2, x: 147, y: 110, radius: 9, found: false }, // Missing window
+      { id: 3, x: 250, y: 60, radius: 8, found: false }, // Different colored car
+      { id: 4, x: 166, y: 253, radius: 10, found: false }, // Different colored robot eyes
+      { id: 5, x: 255, y: 50, radius: 8, found: false }, // Missing laser beam
+      { id: 6, x: 370, y: 100, radius: 9, found: false }, // Extra cyber bird
+      { id: 7, x: 210, y: 54, radius: 8, found: false }, // Extra neon sign
+      { id: 8, x: 467, y: 230, radius: 10, found: false }, // Different building color
+      { id: 9, x: 353, y: 46, radius: 8, found: false }, // Extra drone
+      { id: 10, x: 100, y: 284, radius: 9, found: false }, // Extra cyber cat
+      { id: 11, x: 287, y: 45, radius: 8, found: false }, // Extra hologram
+      { id: 12, x: 30, y: 27, radius: 10, found: false }, // Missing digital rain
+      { id: 13, x: 136, y: 83, radius: 8, found: false }, // Extra antenna
+      { id: 14, x: 320, y: 85, radius: 9, found: false }, // Extra energy beam
+      { id: 15, x: 460, y: 120, radius: 8, found: false } // Extra cyber fish
+    ]
   }
 ];
 

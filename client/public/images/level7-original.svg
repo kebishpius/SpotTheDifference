@@ -1,0 +1,68 @@
+<svg width="500" height="300" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sky -->
+  <rect width="500" height="150" fill="#87CEEB"/>
+  
+  <!-- Clouds -->
+  <circle cx="100" cy="50" r="20" fill="white"/>
+  <circle cx="120" cy="50" r="25" fill="white"/>
+  <circle cx="140" cy="50" r="20" fill="white"/>
+  
+  <!-- Ground -->
+  <rect y="150" width="500" height="150" fill="#228B22"/>
+  
+  <!-- Castle Main Structure -->
+  <rect x="150" y="80" width="200" height="120" fill="#808080"/>
+  
+  <!-- Castle Towers -->
+  <rect x="120" y="60" width="40" height="140" fill="#696969"/>
+  <rect x="340" y="60" width="40" height="140" fill="#696969"/>
+  <rect x="220" y="40" width="60" height="160" fill="#708090"/>
+  
+  <!-- Tower Tops -->
+  <polygon points="120,60 140,40 160,60" fill="#8B0000"/>
+  <polygon points="340,60 360,40 380,60" fill="#8B0000"/>
+  <polygon points="220,40 250,20 280,40" fill="#8B0000"/>
+  
+  <!-- Castle Gate -->
+  <rect x="235" y="140" width="30" height="60" fill="#654321"/>
+  <path d="M235,140 Q250,130 265,140" fill="#654321"/>
+  
+  <!-- Windows -->
+  <rect x="180" y="100" width="15" height="20" fill="#000080"/>
+  <rect x="305" y="100" width="15" height="20" fill="#000080"/>
+  <rect x="240" y="70" width="20" height="25" fill="#000080"/>
+  <rect x="140" y="90" width="12" height="15" fill="#000080"/>
+  <rect x="356" y="90" width="12" height="15" fill="#000080"/>
+  
+  <!-- Flags -->
+  <rect x="138" y="35" width="2" height="30" fill="#8B4513"/>
+  <polygon points="140,35 155,40 140,45" fill="#FF0000"/>
+  <rect x="358" y="35" width="2" height="30" fill="#8B4513"/>
+  <polygon points="360,35 375,40 360,45" fill="#0000FF"/>
+  <rect x="248" y="15" width="2" height="30" fill="#8B4513"/>
+  <polygon points="250,15 265,20 250,25" fill="#FFD700"/>
+  
+  <!-- Knights -->
+  <rect x="100" y="170" width="8" height="20" fill="#C0C0C0"/>
+  <circle cx="104" cy="165" r="4" fill="#FFDBAC"/>
+  <rect x="102" y="155" width="4" height="15" fill="#FF0000"/>
+  
+  <rect x="400" y="175" width="8" height="15" fill="#C0C0C0"/>
+  <circle cx="404" cy="170" r="4" fill="#FFDBAC"/>
+  <rect x="402" y="160" width="4" height="15" fill="#0000FF"/>
+  
+  <!-- Trees -->
+  <circle cx="50" cy="140" r="25" fill="#228B22"/>
+  <rect x="47" y="140" width="6" height="35" fill="#8B4513"/>
+  
+  <circle cx="450" cy="135" r="30" fill="#228B22"/>
+  <rect x="447" y="135" width="6" height="40" fill="#8B4513"/>
+  
+  <!-- Moat -->
+  <ellipse cx="250" cy="220" rx="150" ry="20" fill="#4682B4"/>
+  
+  <!-- Bridge -->
+  <rect x="220" y="200" width="60" height="15" fill="#8B4513"/>
+  <rect x="225" y="190" width="5" height="30" fill="#8B4513"/>
+  <rect x="270" y="190" width="5" height="30" fill="#8B4513"/>
+</svg>

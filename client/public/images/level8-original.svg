@@ -1,0 +1,90 @@
+<svg width="500" height="300" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Jungle Background -->
+  <rect width="500" height="300" fill="#228B22"/>
+  
+  <!-- Dense Forest -->
+  <circle cx="50" cy="200" r="40" fill="#006400"/>
+  <circle cx="120" cy="180" r="35" fill="#228B22"/>
+  <circle cx="200" cy="190" r="45" fill="#006400"/>
+  <circle cx="280" cy="175" r="38" fill="#228B22"/>
+  <circle cx="380" cy="185" r="42" fill="#006400"/>
+  <circle cx="450" cy="195" r="35" fill="#228B22"/>
+  
+  <!-- Tree Trunks -->
+  <rect x="47" y="200" width="6" height="60" fill="#8B4513"/>
+  <rect x="117" y="180" width="6" height="80" fill="#8B4513"/>
+  <rect x="197" y="190" width="6" height="70" fill="#8B4513"/>
+  <rect x="277" y="175" width="6" height="85" fill="#8B4513"/>
+  <rect x="377" y="185" width="6" height="75" fill="#8B4513"/>
+  <rect x="447" y="195" width="6" height="65" fill="#8B4513"/>
+  
+  <!-- Vines -->
+  <path d="M100,50 Q105,80 110,110 Q115,140 120,170" stroke="#228B22" stroke-width="3" fill="none"/>
+  <path d="M250,40 Q255,70 260,100 Q265,130 270,160" stroke="#228B22" stroke-width="3" fill="none"/>
+  <path d="M400,60 Q395,90 390,120 Q385,150 380,180" stroke="#228B22" stroke-width="3" fill="none"/>
+  
+  <!-- Monkeys -->
+  <circle cx="170" cy="100" r="8" fill="#8B4513"/>
+  <circle cx="170" cy="90" r="5" fill="#FFDBAC"/>
+  <circle cx="168" cy="88" r="1" fill="#000000"/>
+  <circle cx="172" cy="88" r="1" fill="#000000"/>
+  <ellipse cx="170" cy="120" rx="6" ry="12" fill="#8B4513"/>
+  
+  <circle cx="330" cy="120" r="8" fill="#8B4513"/>
+  <circle cx="330" cy="110" r="5" fill="#FFDBAC"/>
+  <circle cx="328" cy="108" r="1" fill="#000000"/>
+  <circle cx="332" cy="108" r="1" fill="#000000"/>
+  <ellipse cx="330" cy="140" rx="6" ry="12" fill="#8B4513"/>
+  
+  <!-- Parrots -->
+  <ellipse cx="90" cy="70" rx="8" ry="12" fill="#FF0000"/>
+  <circle cx="90" cy="65" r="4" fill="#FFD700"/>
+  <polygon points="85,65 80,63 85,67" fill="#FFA500"/>
+  <circle cx="88" cy="64" r="1" fill="#000000"/>
+  
+  <ellipse cx="410" cy="90" rx="8" ry="12" fill="#0000FF"/>
+  <circle cx="410" cy="85" r="4" fill="#FFFF00"/>
+  <polygon points="405,85 400,83 405,87" fill="#FFA500"/>
+  <circle cx="408" cy="84" r="1" fill="#000000"/>
+  
+  <!-- Butterflies -->
+  <ellipse cx="250" cy="80" rx="4" ry="2" fill="#FF69B4"/>
+  <ellipse cx="254" cy="80" rx="4" ry="2" fill="#FF69B4"/>
+  <rect x="251" y="78" width="1" height="4" fill="#000000"/>
+  
+  <ellipse cx="120" cy="160" rx="3" ry="2" fill="#00CED1"/>
+  <ellipse cx="123" cy="160" rx="3" ry="2" fill="#00CED1"/>
+  <rect x="121" y="158" width="1" height="4" fill="#000000"/>
+  
+  <!-- Flowers -->
+  <circle cx="60" cy="250" r="5" fill="#FF1493"/>
+  <circle cx="140" cy="260" r="4" fill="#FFD700"/>
+  <circle cx="220" cy="255" r="5" fill="#FF4500"/>
+  <circle cx="300" cy="265" r="4" fill="#9370DB"/>
+  <circle cx="380" cy="250" r="5" fill="#FF69B4"/>
+  
+  <!-- Jaguar -->
+  <ellipse cx="200" cy="250" rx="25" ry="12" fill="#DEB887"/>
+  <circle cx="180" cy="245" r="8" fill="#DEB887"/>
+  <polygon points="170,245 165,243 170,247" fill="#DEB887"/>
+  <circle cx="177" cy="243" r="1" fill="#000000"/>
+  <circle cx="183" cy="243" r="1" fill="#000000"/>
+  <ellipse cx="225" cy="250" rx="8" ry="3" fill="#DEB887"/>
+  <!-- Spots -->
+  <circle cx="190" cy="245" r="2" fill="#8B4513"/>
+  <circle cx="205" cy="248" r="2" fill="#8B4513"/>
+  <circle cx="215" cy="252" r="2" fill="#8B4513"/>
+  
+  <!-- Toucan -->
+  <ellipse cx="440" cy="110" rx="12" ry="8" fill="#000000"/>
+  <circle cx="435" cy="108" r="3" fill="#FFFF00"/>
+  <polygon points="425,108 415,106 425,110" fill="#FFA500"/>
+  <circle cx="433" cy="107" r="1" fill="#000000"/>
+  
+  <!-- Spider -->
+  <circle cx="350" cy="200" r="3" fill="#000000"/>
+  <path d="M347,197 L340,190" stroke="#000000" stroke-width="1"/>
+  <path d="M353,197 L360,190" stroke="#000000" stroke-width="1"/>
+  <path d="M347,203 L340,210" stroke="#000000" stroke-width="1"/>
+  <path d="M353,203 L360,210" stroke="#000000" stroke-width="1"/>
+</svg>

@@ -1,6 +1,6 @@
 # Overview
 
-Spot the Difference is an interactive web-based game built with React that challenges players to find differences between two similar images across 5 progressively difficult levels. The game features a timer system, scoring mechanism, level progression, and responsive design for desktop, tablet, and mobile devices. Players must find all differences within the time limit to unlock new levels and advance through the game.
+Spot the Difference is an interactive web-based game built with React that challenges players to find differences between two similar images across 10 progressively difficult levels with unique themes. The game features a timer system with 5-second penalties for incorrect guesses, scoring mechanism, level progression, and responsive design for desktop, tablet, and mobile devices. Players must find all differences within the time limit to unlock new levels and advance through increasingly challenging stages from easy garden scenes to complex cyberpunk cityscapes.
 
 # User Preferences
 
@@ -27,9 +27,15 @@ The application uses a Node.js Express server with a minimal API structure:
 ## Game Logic Design
 The core game mechanics are handled through React state management:
 
-- **Level System**: 5 predefined levels with increasing difficulty (fewer time limits, more differences)
+- **Level System**: 10 predefined levels with increasing difficulty and unique themes:
+  - Levels 1-2: Easy (3-4 differences, 90-80 seconds)
+  - Levels 3-4: Medium (5-6 differences, 75-70 seconds)  
+  - Levels 5-7: Hard (7-9 differences, 70-55 seconds)
+  - Levels 8-9: Expert (10-11 differences, 50-45 seconds)
+  - Level 10: Master (15 differences, 40 seconds)
 - **Difference Detection**: Click-based interaction system with coordinate-based hit detection using radius calculations
 - **Timer System**: Real-time countdown with automatic game ending when time expires
+- **Time Penalty System**: 5-second time deduction for each incorrect guess
 - **Progression System**: Level unlocking mechanism where completing a level unlocks the next one
 - **Scoring System**: Point-based rewards (100 points per difference found)
 

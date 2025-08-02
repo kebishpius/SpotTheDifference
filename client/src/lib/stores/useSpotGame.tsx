@@ -37,6 +37,7 @@ interface SpotGameState {
   restartLevel: () => void;
   backToMenu: () => void;
   markDifference: (differenceId: number) => void;
+  applyTimePenalty: () => void;
   tick: () => void;
   setTimer: (timer: NodeJS.Timeout | null) => void;
   unlockLevel: (levelId: number) => void;
@@ -73,7 +74,7 @@ export const useSpotGame = create<SpotGameState>()(
       const state = get();
       const nextLevelId = state.currentLevel + 1;
       
-      if (nextLevelId <= 5) {
+      if (nextLevelId <= 10) {
         // Unlock next level
         set((state) => ({
           unlockedLevels: Math.max(state.unlockedLevels, nextLevelId)
@@ -132,6 +133,26 @@ export const useSpotGame = create<SpotGameState>()(
           foundDifferences: newFoundDifferences,
           score: newScore
         };
+      });
+    },
+    
+    applyTimePenalty: () => {
+      set((state) => {
+        const newTime = Math.max(0, state.timeRemaining - 5);
+        
+        if (newTime <= 0) {
+          if (state.gameTimer) {
+            clearInterval(state.gameTimer);
+          }
+          
+          return {
+            timeRemaining: 0,
+            gamePhase: "levelComplete" as GamePhase,
+            gameTimer: null
+          };
+        }
+        
+        return { timeRemaining: newTime };
       });
     },
     

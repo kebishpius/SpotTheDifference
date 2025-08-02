@@ -1,0 +1,96 @@
+<svg width="500" height="300" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Deep Ocean Background -->
+  <defs>
+    <radialGradient id="oceanGradient" cx="50%" cy="0%" r="100%">
+      <stop offset="0%" style="stop-color:#4682B4"/>
+      <stop offset="100%" style="stop-color:#191970"/>
+    </radialGradient>
+  </defs>
+  <rect width="500" height="300" fill="url(#oceanGradient)"/>
+  
+  <!-- Bubbles - First difference: missing bubble -->
+  <circle cx="80" cy="200" r="2" fill="#87CEEB" opacity="0.6"/>
+  <circle cx="120" cy="180" r="4" fill="#87CEEB" opacity="0.8"/>
+  <circle cx="400" cy="220" r="3" fill="#87CEEB" opacity="0.7"/>
+  <circle cx="450" cy="180" r="2" fill="#87CEEB" opacity="0.6"/>
+  
+  <!-- Coral Reef -->
+  <ellipse cx="80" cy="280" rx="30" ry="40" fill="#FF7F50"/>
+  <ellipse cx="100" cy="270" rx="20" ry="30" fill="#FF6347"/>
+  <!-- Second difference: different colored coral -->
+  <ellipse cx="180" cy="290" rx="25" ry="35" fill="#9370DB"/>
+  <ellipse cx="200" cy="275" rx="15" ry="25" fill="#FF69B4"/>
+  <ellipse cx="380" cy="285" rx="35" ry="45" fill="#32CD32"/>
+  <ellipse cx="410" cy="270" rx="20" ry="30" fill="#228B22"/>
+  
+  <!-- Fish -->
+  <ellipse cx="180" cy="120" rx="20" ry="8" fill="#FFD700"/>
+  <polygon points="160,120 150,115 150,125" fill="#FFD700"/>
+  <circle cx="190" cy="118" r="2" fill="#000000"/>
+  
+  <ellipse cx="280" cy="160" rx="15" ry="6" fill="#FF4500"/>
+  <polygon points="265,160 255,157 255,163" fill="#FF4500"/>
+  <circle cx="290" cy="159" r="1.5" fill="#000000"/>
+  
+  <!-- Third difference: different colored fish -->
+  <ellipse cx="380" cy="140" rx="18" ry="7" fill="#FF1493"/>
+  <polygon points="362,140 352,137 352,143" fill="#FF1493"/>
+  <circle cx="392" cy="138" r="2" fill="#000000"/>
+  
+  <ellipse cx="150" cy="220" rx="12" ry="5" fill="#FF69B4"/>
+  <polygon points="138,220 130,218 130,222" fill="#FF69B4"/>
+  <circle cx="158" cy="219" r="1" fill="#000000"/>
+  
+  <ellipse cx="320" cy="200" rx="16" ry="6" fill="#00CED1"/>
+  <polygon points="304,200 295,198 295,202" fill="#00CED1"/>
+  <circle cx="330" cy="199" r="1.5" fill="#000000"/>
+  
+  <!-- Seahorse -->
+  <path d="M420,180 Q425,170 430,160 Q435,150 440,140" stroke="#FF1493" stroke-width="3" fill="none"/>
+  <circle cx="440" cy="140" r="5" fill="#FF1493"/>
+  <circle cx="442" cy="138" r="1" fill="#000000"/>
+  
+  <!-- Jellyfish -->
+  <ellipse cx="250" cy="100" rx="25" ry="15" fill="#DDA0DD" opacity="0.8"/>
+  <path d="M230,115 Q235,130 240,145" stroke="#DDA0DD" stroke-width="2" fill="none"/>
+  <path d="M250,115 Q255,125 260,135" stroke="#DDA0DD" stroke-width="2" fill="none"/>
+  <path d="M270,115 Q265,130 260,145" stroke="#DDA0DD" stroke-width="2" fill="none"/>
+  
+  <!-- Seaweed -->
+  <path d="M30,300 Q35,280 40,260 Q45,240 50,220 Q55,200 60,180" stroke="#228B22" stroke-width="4" fill="none"/>
+  <path d="M460,300 Q455,285 450,270 Q445,255 440,240" stroke="#006400" stroke-width="4" fill="none"/>
+  
+  <!-- Starfish -->
+  <polygon points="350,250 355,240 365,242 358,232 368,225 355,230 352,220 349,230 336,225 346,232 339,242 349,240" fill="#FF6347"/>
+  
+  <!-- Submarine -->
+  <ellipse cx="100" cy="80" rx="40" ry="15" fill="#C0C0C0"/>
+  <rect x="80" y="70" width="40" height="20" fill="#696969"/>
+  <circle cx="90" cy="80" r="6" fill="#87CEEB"/>
+  <circle cx="110" cy="80" r="6" fill="#87CEEB"/>
+  <rect x="60" y="85" width="15" height="3" fill="#C0C0C0"/>
+  <rect x="125" y="85" width="15" height="3" fill="#C0C0C0"/>
+  
+  <!-- Fourth difference: extra octopus -->
+  <ellipse cx="150" cy="160" rx="15" ry="10" fill="#8B0000"/>
+  <path d="M140,170 Q135,180 130,190" stroke="#8B0000" stroke-width="2" fill="none"/>
+  <path d="M145,170 Q140,185 135,200" stroke="#8B0000" stroke-width="2" fill="none"/>
+  <path d="M155,170 Q160,185 165,200" stroke="#8B0000" stroke-width="2" fill="none"/>
+  <path d="M160,170 Q165,180 170,190" stroke="#8B0000" stroke-width="2" fill="none"/>
+  
+  <!-- Fifth difference: extra treasure chest -->
+  <rect x="300" y="260" width="30" height="20" fill="#8B4513"/>
+  <ellipse cx="315" cy="260" rx="15" ry="8" fill="#FFD700"/>
+  <rect x="310" y="265" width="10" height="3" fill="#FFD700"/>
+  
+  <!-- Sixth difference: different submarine window -->
+  <circle cx="90" cy="80" r="6" fill="#FF0000"/>
+  
+  <!-- Seventh difference: extra school of fish -->
+  <ellipse cx="60" cy="140" rx="8" ry="3" fill="#00FFFF"/>
+  <ellipse cx="70" cy="135" rx="8" ry="3" fill="#00FFFF"/>
+  <ellipse cx="65" cy="145" rx="8" ry="3" fill="#00FFFF"/>
+  
+  <!-- Eighth difference: missing starfish arm -->
+  <polygon points="350,250 355,240 365,242 358,232 368,225 355,230 352,220 349,230 336,225 346,232" fill="#FF6347"/>
+</svg>

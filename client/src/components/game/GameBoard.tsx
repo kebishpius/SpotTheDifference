@@ -9,6 +9,7 @@ export default function GameBoard() {
     currentLevel, 
     foundDifferences, 
     markDifference, 
+    applyTimePenalty,
     setTimer, 
     tick, 
     gamePhase 
@@ -73,6 +74,9 @@ export default function GameBoard() {
         }, 300);
       }
     } else {
+      // Apply 5 second time penalty for incorrect guess
+      applyTimePenalty();
+      
       // Show incorrect click feedback - convert back to relative position for UI
       const gameAreaRect = gameAreaRef.current?.getBoundingClientRect();
       const relativeX = gameAreaRect ? event.clientX - gameAreaRect.left : x;

@@ -1,0 +1,94 @@
+<svg width="500" height="300" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Arctic Sky -->
+  <rect width="500" height="200" fill="#B0E0E6"/>
+  
+  <!-- Snow Ground -->
+  <rect y="200" width="500" height="100" fill="#FFFAFA"/>
+  
+  <!-- Mountains -->
+  <polygon points="0,200 100,80 200,200" fill="#F0F8FF"/>
+  <polygon points="150,200 250,60 350,200" fill="#F0F8FF"/>
+  <polygon points="300,200 400,90 500,200" fill="#F0F8FF"/>
+  
+  <!-- Ice Caps -->
+  <polygon points="80,110 100,80 120,110" fill="#FFFFFF"/>
+  <polygon points="230,90 250,60 270,90" fill="#FFFFFF"/>
+  <polygon points="380,120 400,90 420,120" fill="#FFFFFF"/>
+  
+  <!-- Icebergs -->
+  <polygon points="50,200 80,160 110,200" fill="#E0FFFF"/>
+  <polygon points="350,200 380,170 410,200" fill="#E0FFFF"/>
+  
+  <!-- Polar Bears -->
+  <ellipse cx="150" cy="230" rx="20" ry="12" fill="#FFFAFA"/>
+  <circle cx="135" cy="225" r="8" fill="#FFFAFA"/>
+  <circle cx="132" cy="223" r="1" fill="#000000"/>
+  <circle cx="138" cy="223" r="1" fill="#000000"/>
+  <polygon points="128,223 125,221 128,225" fill="#000000"/>
+  
+  <ellipse cx="320" cy="235" rx="18" ry="10" fill="#FFFAFA"/>
+  <circle cx="308" cy="230" r="7" fill="#FFFAFA"/>
+  <circle cx="305" cy="228" r="1" fill="#000000"/>
+  <circle cx="311" cy="228" r="1" fill="#000000"/>
+  <polygon points="302,228 299,226 302,230" fill="#000000"/>
+  
+  <!-- Seals -->
+  <ellipse cx="180" cy="240" rx="15" ry="8" fill="#708090"/>
+  <circle cx="170" cy="237" r="5" fill="#708090"/>
+  <circle cx="168" cy="235" r="1" fill="#000000"/>
+  
+  <ellipse cx="250" cy="245" rx="12" ry="6" fill="#708090"/>
+  <circle cx="242" cy="243" r="4" fill="#708090"/>
+  <circle cx="240" cy="241" r="1" fill="#000000"/>
+  
+  <!-- Penguins -->
+  <ellipse cx="220" cy="235" rx="8" ry="15" fill="#000000"/>
+  <ellipse cx="220" cy="235" rx="5" ry="12" fill="#FFFFFF"/>
+  <circle cx="220" cy="222" r="4" fill="#000000"/>
+  <circle cx="218" cy="220" r="1" fill="#FFFFFF"/>
+  <polygon points="215,222 212,221 215,223" fill="#FFA500"/>
+  
+  <ellipse cx="290" cy="240" rx="6" ry="12" fill="#000000"/>
+  <ellipse cx="290" cy="240" rx="4" ry="10" fill="#FFFFFF"/>
+  <circle cx="290" cy="230" r="3" fill="#000000"/>
+  <circle cx="288" cy="228" r="1" fill="#FFFFFF"/>
+  <polygon points="286,228 284,227 286,229" fill="#FFA500"/>
+  
+  <!-- Walrus -->
+  <ellipse cx="100" cy="245" rx="25" ry="15" fill="#8B4513"/>
+  <circle cx="85" cy="240" r="10" fill="#8B4513"/>
+  <circle cx="82" cy="238" r="1" fill="#000000"/>
+  <circle cx="88" cy="238" r="1" fill="#000000"/>
+  <rect x="79" y="242" width="2" height="8" fill="#FFFAFA"/>
+  <rect x="85" y="242" width="2" height="8" fill="#FFFAFA"/>
+  
+  <!-- Arctic Fox -->
+  <ellipse cx="390" cy="240" rx="12" ry="6" fill="#FFFAFA"/>
+  <circle cx="402" cy="237" r="4" fill="#FFFAFA"/>
+  <polygon points="408,237 412,235 408,239" fill="#FFFAFA"/>
+  <circle cx="400" cy="235" r="1" fill="#000000"/>
+  <circle cx="404" cy="235" r="1" fill="#000000"/>
+  <polygon points="398,235 396,233 398,237" fill="#000000"/>
+  
+  <!-- Snowman -->
+  <circle cx="430" cy="250" r="8" fill="#FFFAFA"/>
+  <circle cx="430" cy="235" r="6" fill="#FFFAFA"/>
+  <circle cx="430" cy="222" r="4" fill="#FFFAFA"/>
+  <circle cx="428" cy="220" r="1" fill="#000000"/>
+  <circle cx="432" cy="220" r="1" fill="#000000"/>
+  <polygon points="430,222 428,224 432,224" fill="#FFA500"/>
+  <circle cx="428" cy="233" r="1" fill="#000000"/>
+  <circle cx="432" cy="233" r="1" fill="#000000"/>
+  <circle cx="430" cy="237" r="1" fill="#000000"/>
+  
+  <!-- Northern Lights -->
+  <path d="M0,50 Q100,30 200,50 Q300,70 400,50 Q450,40 500,50" stroke="#00FF7F" stroke-width="3" fill="none" opacity="0.7"/>
+  <path d="M0,70 Q100,50 200,70 Q300,90 400,70 Q450,60 500,70" stroke="#FF69B4" stroke-width="2" fill="none" opacity="0.6"/>
+  
+  <!-- Igloos -->
+  <ellipse cx="60" cy="220" rx="15" ry="10" fill="#F0F8FF"/>
+  <rect x="55" y="225" width="10" height="8" fill="#000000"/>
+  
+  <ellipse cx="450" cy="225" rx="12" ry="8" fill="#F0F8FF"/>
+  <rect x="446" y="228" width="8" height="6" fill="#000000"/>
+</svg>
