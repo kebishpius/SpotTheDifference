@@ -6,7 +6,7 @@ export const levels: Level[] = [
     name: "Garden Scene",
     originalImage: "/images/level1-original.svg",
     modifiedImage: "/images/level1-modified.svg",
-    timeLimit: 120, // 2 minutes
+    timeLimit: 90, // 1 min 30 sec
     difficulty: "Easy",
     differences: [
       { id: 1, x: 150, y: 185, radius: 25, found: false }, // Missing pink flower
@@ -19,7 +19,7 @@ export const levels: Level[] = [
     name: "City Street",
     originalImage: "/images/level2-original.svg",
     modifiedImage: "/images/level2-modified.svg",
-    timeLimit: 100, // 1 min 40 sec
+    timeLimit: 80, // 1 min 20 sec
     difficulty: "Easy",
     differences: [
       { id: 1, x: 52, y: 147, radius: 20, found: false }, // Window turned off
@@ -33,7 +33,7 @@ export const levels: Level[] = [
     name: "Beach Resort",
     originalImage: "/images/level3-original.svg",
     modifiedImage: "/images/level3-modified.svg",
-    timeLimit: 90, // 1 min 30 sec
+    timeLimit: 75, // 1 min 15 sec
     difficulty: "Medium",
     differences: [
       { id: 1, x: 87, y: 140, radius: 20, found: false }, // Missing coconuts
@@ -48,7 +48,7 @@ export const levels: Level[] = [
     name: "Mountain Vista",
     originalImage: "/images/level4-original.svg",
     modifiedImage: "/images/level4-modified.svg",
-    timeLimit: 80, // 1 min 20 sec
+    timeLimit: 70, // 1 min 10 sec
     difficulty: "Medium",
     differences: [
       { id: 1, x: 200, y: 90, radius: 20, found: false }, // Missing snow cap
