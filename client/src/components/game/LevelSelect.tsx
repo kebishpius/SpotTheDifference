@@ -21,7 +21,7 @@ export default function LevelSelect() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center p-4">
+    <div className="min-h-screen flex flex-col items-center p-4 py-8">
       <div className="bg-white rounded-2xl shadow-2xl p-8 max-w-4xl w-full">
         <div className="text-center mb-8">
           <h1 className="text-4xl font-bold text-gray-800 mb-2">
